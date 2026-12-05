@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "hooks": {
+    "sessionStart": [
+      {
+        "type": "command",
+        "command": "python .github/hooks/session_start.py",
+        "bash": "python3 .github/hooks/session_start.py",
+        "powershell": "py -3 .github/hooks/session_start.py",
+        "cwd": ".",
+        "timeoutSec": 10
+      }
+    ],
+    "preToolUse": [
+      {
+        "type": "command",
+        "command": "python .github/hooks/pre_tool_guard.py",
+        "bash": "python3 .github/hooks/pre_tool_guard.py",
+        "powershell": "py -3 .github/hooks/pre_tool_guard.py",
+        "cwd": ".",
+        "timeoutSec": 10
+      }
+    ],
+    "postToolUse": [
+      {
+        "type": "command",
+        "command": "python .github/hooks/post_tool_check.py",
+        "bash": "python3 .github/hooks/post_tool_check.py",
+        "powershell": "py -3 .github/hooks/post_tool_check.py",
+        "cwd": ".",
+        "timeoutSec": 10
+      }
+    ],
+    "agentStop": [
+      {
+        "type": "command",
+        "command": "python .github/hooks/agent_stop_check.py",
+        "bash": "python3 .github/hooks/agent_stop_check.py",
+        "powershell": "py -3 .github/hooks/agent_stop_check.py",
+        "cwd": ".",
+        "timeoutSec": 30
+      }
+    ]
+  }
+}
