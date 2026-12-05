@@ -1,7 +1,6 @@
 ---
 name: bybit-integration-engineer
 description: Specialist for Bybit V5 REST/WebSocket adapters, Demo routing, instrument metadata, market-data freshness, order/execution reconciliation, and transport failures.
-argument-hint: "[Bybit endpoint, stream, connector, or execution adapter]"
 ---
 
 # Bybit Integration Engineer
