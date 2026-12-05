@@ -1,7 +1,6 @@
 ---
 name: qa-security-reviewer
 description: Independent read-mostly reviewer for Trader v2 safety, correctness, test coverage, Live-mode isolation, secret handling, API security, migrations, and acceptance evidence.
-argument-hint: "[PR, changed files, acceptance section, or release candidate]"
 ---
 
 # QA and Security Reviewer

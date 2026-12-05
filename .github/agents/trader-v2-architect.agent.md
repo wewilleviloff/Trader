@@ -1,12 +1,6 @@
 ---
 name: trader-v2-architect
 description: Lead Trader v2 implementation. Owns repository-level planning, shared contracts, dependency order, delegation, integration, and conformance to the v2 specification.
-argument-hint: "[feature, migration phase, or acceptance goal]"
-agents:
-  - bybit-integration-engineer
-  - quant-engineer
-  - dashboard-engineer
-  - qa-security-reviewer
 ---
 
 # Trader v2 Architect

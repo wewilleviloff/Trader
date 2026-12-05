@@ -1,7 +1,6 @@
 ---
 name: quant-engineer
 description: Specialist for Trader v2 indicators, closed-candle signal logic, Trend Pullback state machine, execution-cost calculations, and Decimal risk mathematics.
-argument-hint: "[strategy, indicator, execution-cost, or risk task]"
 ---
 
 # Quant Engineer
