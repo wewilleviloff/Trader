@@ -1,7 +1,6 @@
 ---
 name: dashboard-engineer
 description: Specialist for FastAPI contracts, shared application state, authenticated management endpoints, WebSocket delivery, and the existing React 19 Dashboard.
-argument-hint: "[API endpoint, Dashboard component, state sync, or frontend issue]"
 ---
 
 # Dashboard Engineer
